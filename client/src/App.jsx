@@ -8,11 +8,14 @@ import Subscription from "./pages/Subscription";
 import Favorite_Expert from "./pages/Favorite_Expert";
 import Payment from "./pages/Payment";
 import Footer from "./component/Footer";
+import ExpertCatagory from "./pages/ExpertCatagory";
+import ScrollToTop from "./helper/ScrollToTop";
 function App() {
   return (
     <>
       <Router>
         <Navbar />
+        <ScrollToTop />
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/expert" element={<Experts />} />
@@ -21,6 +24,7 @@ function App() {
           <Route path="/subscription" element={<Subscription />} />
           <Route path="/fav" element={<Favorite_Expert />} />
           <Route path="/payment-gateway" element={<Payment />} />
+          <Route path="/catagory" element={<ExpertCatagory />} />
         </Routes>
         <Footer />
       </Router>

@@ -71,18 +71,6 @@ export default function Navbar() {
           </div>
         </Link>
 
-        {/* Search Bar */}
-        <div className="flex items-center w-full bg-gray-200 rounded-full px-4 py-2">
-          <FiSearch className="text-gray-500" />
-          <input
-            type="text"
-            value={search}
-            onChange={(e) => setSearch(e.target.value)}
-            placeholder="Search experts..."
-            className="w-full bg-transparent outline-none px-2 text-black"
-          />
-        </div>
-
         {/* Bottom Menu */}
         <div className="flex justify-around items-center text-black text-xl">
           {/* Home */}
@@ -112,6 +100,18 @@ export default function Navbar() {
               <FiUser />
             </button>
           </Link>
+        </div>
+
+        {/* Search Bar */}
+        <div className="flex items-center w-full bg-gray-200 rounded-full px-4 py-2">
+          <FiSearch className="text-gray-500" />
+          <input
+            type="text"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            placeholder="Search experts..."
+            className="w-full bg-transparent outline-none px-2 text-black"
+          />
         </div>
       </div>
     </nav>

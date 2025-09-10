@@ -23,15 +23,11 @@ export default function HomePage() {
             Connect with counselors, advocates, and professionals to solve your
             problems. Get instant advice through chat, call, or video.
           </p>
-          <button
-            onClick={() => {
-              const section = document.getElementById("experts");
-              section?.scrollIntoView({ behavior: "smooth" });
-            }}
-            className="px-6 py-3 bg-orange-500 text-black font-semibold rounded-lg hover:bg-orange-600"
-          >
-            Talk to an Expert
-          </button>
+          <Link to={"/catagory"}>
+            <button className="px-6 py-3 bg-orange-500 text-black font-semibold rounded-lg hover:bg-orange-600">
+              Talk to an Expert
+            </button>
+          </Link>
         </div>
       </section>
 
@@ -53,36 +49,6 @@ export default function HomePage() {
               img: "https://randomuser.me/api/portraits/men/46.jpg",
               desc: "Legal expert with years of experience in client support.",
               rating: 5,
-            },
-            {
-              role: "Life Coach",
-              img: "https://randomuser.me/api/portraits/women/47.jpg",
-              desc: "Motivating and guiding you towards personal growth.",
-              rating: 4,
-            },
-            {
-              role: "Life Coach",
-              img: "https://randomuser.me/api/portraits/women/47.jpg",
-              desc: "Motivating and guiding you towards personal growth.",
-              rating: 4,
-            },
-            {
-              role: "Life Coach",
-              img: "https://randomuser.me/api/portraits/women/47.jpg",
-              desc: "Motivating and guiding you towards personal growth.",
-              rating: 4,
-            },
-            {
-              role: "Life Coach",
-              img: "https://randomuser.me/api/portraits/women/47.jpg",
-              desc: "Motivating and guiding you towards personal growth.",
-              rating: 4,
-            },
-            {
-              role: "Life Coach",
-              img: "https://randomuser.me/api/portraits/women/47.jpg",
-              desc: "Motivating and guiding you towards personal growth.",
-              rating: 4,
             },
           ].map((expert, i) => (
             <div
@@ -121,6 +87,17 @@ export default function HomePage() {
               </div>
             </div>
           ))}
+          {/* Third Card Redirect */}
+          <Link to="/catagory">
+            <div className="bg-white text-black h-80 rounded-xl shadow-lg p-6 flex flex-col items-center justify-center w-full max-w-xs cursor-pointer hover:bg-orange-50 transition">
+              <h3 className="text-xl font-semibold text-orange-500 mb-2">
+                View More Experts
+              </h3>
+              <p className="text-gray-500 text-sm text-center">
+                Click to explore all our experts
+              </p>
+            </div>
+          </Link>
         </div>
       </section>
 
